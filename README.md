@@ -104,3 +104,9 @@ SalineX received the **Best Project – 1st Prize** recognition at college, as r
 ---
 
 For project background and portfolio work, visit [Omkar's portfolio](https://omkar-kulkarni-portfolio.omkar260205.chatgpt.site/).
+
+
+## Engineering documentation
+
+- [System architecture](docs/architecture.md) — prototype components, data flow, communication design notes, and safety boundaries.
+- [Prototype validation plan](docs/validation-plan.md) — functional and offline test checklist with a test-record template.
